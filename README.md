@@ -21,24 +21,13 @@ Easy maintenance.
 
 Saves time and effort.
 
-Example
 
-python
-import math
-
-print(math.sqrt(25))
-Conclusion
 Modules and packages help us write clean, organized, and reusable Python programs. They are useful for managing small as well as large projects.
 What is a Module?
-A module is a Python file that contains functions, variables, and classes. It allows us to reuse code in different programs.
-
-Example:
+A module is a Python file that contains functions, variables, and classes. It allows us to reuse code in different programs
 
 
 python
-import math
-
-print(math.sqrt(25))
 📦 What is a Package?
 A package is a collection of related Python modules stored in a directory. It helps organize large Python projects.
 
